@@ -1,0 +1,21 @@
+{
+    "format_version": 1,
+    "items": [
+        {
+            "id": "item-7319",
+            "name": "Route 7",
+            "category": "bus",
+            "year": 1998,
+            "length_km": 12.5,
+            "stops_count": 20
+        },
+        {
+            "id": "item-7320",
+            "name": "Route 35",
+            "category": "bus",
+            "year": 2001,
+            "length_km": 14.7,
+            "stops_count": 26
+        }
+    ]
+}
