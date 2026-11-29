@@ -98,3 +98,6 @@ class Catalog:
             if query in route.name.casefold():
                 answer.append(route)
         return answer
+
+    def load_new_catalog(self, routes: list[Route]) -> None:
+        self.items = {route.id: route for route in routes}
